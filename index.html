@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budget Planner · NSPRD Team</title>
+  <meta name="description" content="Budget Planner for Android: plan your monthly budget, log transactions and track spending. Your budget data stays on your device.">
+  <style>
+    :root { --primary: #4F46E5; --text: #1B1F3B; --muted: #6B7189; --border: #E7E9F2; --bg: #F5F6FB; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Roboto, system-ui, -apple-system, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+    header { background: linear-gradient(135deg, #4F46E5, #7C3AED 60%, #9F67FA); color: #fff; padding: 64px 20px 88px; text-align: center; }
+    .logo { width: 88px; height: 88px; border-radius: 24px; background: rgba(255,255,255,.15); display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 10px 30px rgba(30, 27, 75, .25); }
+    h1 { margin: 20px 0 6px; font-size: 40px; letter-spacing: -.8px; }
+    header p { margin: 0 auto; max-width: 520px; font-size: 18px; opacity: .92; }
+    .cta { display: inline-block; margin-top: 28px; background: #fff; color: var(--primary); font-weight: 600; padding: 12px 26px; border-radius: 999px; text-decoration: none; }
+    main { max-width: 880px; margin: -48px auto 0; padding: 0 20px 48px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 22px 24px; box-shadow: 0 6px 24px rgba(79, 70, 229, .08); }
+    .card h2 { font-size: 17px; margin: 0 0 6px; }
+    .card p { margin: 0; color: var(--muted); }
+    footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 36px; }
+    footer a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo" aria-hidden="true">
+      <svg width="64" height="64" viewBox="30 30 48 48">
+        <circle cx="54" cy="54" r="21" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="8"/>
+        <path d="M54,33 A21,21 0 0,1 72.19,64.5" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="54" cy="49" r="5" fill="#FDE68A"/>
+      </svg>
+    </div>
+    <h1>Budget Planner</h1>
+    <p>Plan your monthly budget, log every transaction and see exactly where your money goes.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.nsprdbudgetplanner.app">Get it on Google Play</a>
+  </header>
+  <main>
+    <div class="grid">
+      <div class="card"><h2>Monthly dashboard</h2><p>Income, planned vs actual spending, budget left, savings and net cash flow at a glance.</p></div>
+      <div class="card"><h2>136 ready-made categories</h2><p>Organised into 16 groups, with a default monthly budget you can override for any month.</p></div>
+      <div class="card"><h2>12-month tracker</h2><p>Trend charts and plan-vs-actual grids for the whole year.</p></div>
+      <div class="card"><h2>Private by design</h2><p>Your budget data stays on your phone. Export to CSV for Excel whenever you like.</p></div>
+    </div>
+    <footer>
+      <p><a href="privacy-policy.html">Privacy policy</a> · <a href="mailto:nsprdteam@gmail.com">nsprdteam@gmail.com</a></p>
+      <p>© 2026 NSPRD Team</p>
+    </footer>
+  </main>
+</body>
+</html>
